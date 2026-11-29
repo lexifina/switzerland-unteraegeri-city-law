@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Unteraegeri only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-28 08:30 UTC, Unteraegeri: systematic collection (unteraegeri.tlex.ch): 19 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-11-29 06:54 UTC, Unteraegeri: systematic collection (unteraegeri.tlex.ch): 18 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Unteraegeri: systematic collection (unteraegeri.tlex.ch)](https://unteraegeri.tlex.ch/) | `<act>/` | daily | 2026-11-28 08:30 UTC | no change | watched |
+| [Unteraegeri: systematic collection (unteraegeri.tlex.ch)](https://unteraegeri.tlex.ch/) | `<act>/` | daily | 2026-11-29 06:54 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 06:54](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261129t065404z) | lexwork-unteraegeri-city | 18 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-11-28 08:30](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261128t083018z) | lexwork-unteraegeri-city | 19 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-28 07:11](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261128t071143z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-11-28 06:42](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261128t064225z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
