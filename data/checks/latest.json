@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:00:47Z",
+ "generated": "2026-11-30T07:06:34Z",
  "latest": {
   "lexwork-unteraegeri-city|switzerland/zug/unteraegeri/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 51,
     "source_in_scope": 51
    },
-   "check_id": "ch-lexwork-unteraegeri-city-20261129T065404Z",
+   "check_id": "ch-lexwork-unteraegeri-city-20261130T070004Z",
    "commits": null,
    "corpus": "switzerland/zug/unteraegeri/acts",
    "error": null,
-   "finished": "2026-11-29T06:54:26Z",
+   "finished": "2026-11-30T07:00:24Z",
    "flags": [
     {
      "detail": "1 of 10 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 1,
+   "gap": 0,
    "note": "unteraegeri.tlex.ch: index of 51 acts (51 in force); held 51; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 9 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 18,
+   "requests": 17,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "51 entries, 51 in force (unteraegeri.tlex.ch)",
    "source": "lexwork-unteraegeri-city",
-   "started": "2026-11-29T06:54:04Z",
+   "started": "2026-11-30T07:00:04Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
