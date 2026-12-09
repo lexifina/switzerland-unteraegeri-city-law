@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:34:23Z",
+ "generated": "2026-12-09T16:25:13Z",
  "latest": {
   "lexwork-unteraegeri-city|switzerland/zug/unteraegeri/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 51,
     "source_in_scope": 51
    },
-   "check_id": "ch-lexwork-unteraegeri-city-20261208T062817Z",
+   "check_id": "ch-lexwork-unteraegeri-city-20261209T161941Z",
    "commits": null,
    "corpus": "switzerland/zug/unteraegeri/acts",
    "error": null,
-   "finished": "2026-12-08T06:28:39Z",
+   "finished": "2026-12-09T16:20:02Z",
    "flags": [
     {
-     "detail": "1 of 12 texts differ from the source",
+     "detail": "1 of 10 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "51 entries, 51 in force (unteraegeri.tlex.ch)",
    "source": "lexwork-unteraegeri-city",
-   "started": "2026-12-08T06:28:17Z",
+   "started": "2026-12-09T16:19:41Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 9,
-    "versions_checked": 12,
+    "versions_checked": 10,
     "versions_differ": 1
    }
   }
