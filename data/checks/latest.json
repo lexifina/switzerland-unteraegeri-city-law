@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:11:54Z",
+ "generated": "2026-12-20T16:54:50Z",
  "latest": {
   "lexwork-unteraegeri-city|switzerland/zug/unteraegeri/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-unteraegeri-city-20261219T150744Z",
+   "check_id": "ch-lexwork-unteraegeri-city-20261220T165139Z",
    "commits": null,
    "corpus": "switzerland/zug/unteraegeri/acts",
    "error": "RuntimeError: switzerland-unteraegeri-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:07:46Z",
+   "finished": "2026-12-20T16:51:40Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-unteraegeri-city",
-   "started": "2026-12-19T15:07:44Z",
+   "started": "2026-12-20T16:51:39Z",
    "unexplained": 0,
    "verify": null
   }
