@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Unteraegeri: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:08 UTC, Unteraegeri: Systematische Sammlung (unteraegeri.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, Unteraegeri: Systematische Sammlung (unteraegeri.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261226t212534z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261223t081019z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261223t052053z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261222t150759z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261222t141033z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261222t131013z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -124,9 +127,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-28 07:11](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261128t071143z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-28 06:42](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261128t064225z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-27 07:07](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261127t070750z) | lexwork-unteraegeri-city | 21 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-26 07:13](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261126t071324z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-25 08:21](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261125t082157z) | lexwork-unteraegeri-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-24 12:48](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261124t124859z) | lexwork-unteraegeri-city | 21 | 2 | 0 | 0 | 0 (0) | Änderungen gefunden | [3](https://github.com/lexifina/switzerland-unteraegeri-city-law/compare/6ac42ef01ebb...2d81df46a1e7) |
 
 ## Selbst prüfen
 
