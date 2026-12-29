@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "1-1-1",
-   "path": "1-1-1",
+   "path": "1/1-1-1",
    "id": null,
    "eli": null,
    "title": "Gemeindeordnung",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "1-2-1",
-   "path": "1-2-1",
+   "path": "1/1-2-1",
    "id": "CRS, Beschluss vom 2010-05-12",
    "eli": null,
    "title": "Reglement Ortseingangstafeln",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "1-2-2",
-   "path": "1-2-2",
+   "path": "1/1-2-2",
    "id": "CRS, Beschluss vom 2017-01-25",
    "eli": null,
    "title": "Benutzungsordnung Gemeindearchiv für verwaltungsexterne Personen",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "1-7-1-anstellungsreglement",
-   "path": "1-7-1-anstellungsreglement",
+   "path": "1/1-7-1-anstellungsreglement",
    "id": "CRS -⁠",
    "eli": null,
    "title": "Reglement über das Arbeitsverhältnis des Gemeindepersonals",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "2-1-1",
-   "path": "2-1-1",
+   "path": "2/2-1-1",
    "id": "CRS, Beschluss vom 2019-03-07",
    "eli": null,
    "title": "Verordnung über die Gebühren im Beurkundungswesen",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "4-1-1",
-   "path": "4-1-1",
+   "path": "4/4-1-1",
    "id": "CRS, Beschluss vom 2022-10-14",
    "eli": null,
    "title": "Verordnung Tagesfamilien",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "4-1-1-1",
-   "path": "4-1-1-1",
+   "path": "4/4-1-1-1",
    "id": "CRS, Beschluss vom 2023-01-01",
    "eli": null,
    "title": "Tarifordnung Tagesfamilien",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "4-1-2",
-   "path": "4-1-2",
+   "path": "4/4-1-2",
    "id": "CRS, Beschluss vom 2019-05-22",
    "eli": null,
    "title": "Verordnung Kinderkrippe Wichtelhuus",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "4-1-2-1",
-   "path": "4-1-2-1",
+   "path": "4/4-1-2-1",
    "id": "CRS, Beschluss vom 2019-05-22",
    "eli": null,
    "title": "Tarifordnung Kinderkrippe Wichtelhuus",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "4-1-2-2",
-   "path": "4-1-2-2",
+   "path": "4/4-1-2-2",
    "id": "CRS, Beschluss vom 2017-05-11",
    "eli": null,
    "title": "Verordnung Betreuungsgutscheine Kindertagesstätten und Tagesfamilien",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "4-1-3-betreuungsreglement-ber",
-   "path": "4-1-3-betreuungsreglement-ber",
+   "path": "4/4-1-3-betreuungsreglement-ber",
    "id": "CRS, Beschluss vom 2015-12-14",
    "eli": null,
    "title": "Reglement über die familien- und schulergänzende Kinderbetreuung",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "4-1-3-1-betreuungsverordnung-bev",
-   "path": "4-1-3-1-betreuungsverordnung-bev",
+   "path": "4/4-1-3-1-betreuungsverordnung-bev",
    "id": "CRS 2026-04",
    "eli": null,
    "title": "Verordnung zum Reglement über die familien- und schulergänzende Kinderbetreuung",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "4-1-3-2",
-   "path": "4-1-3-2",
+   "path": "4/4-1-3-2",
    "id": "CRS 2026-09",
    "eli": null,
    "title": "Tarifordnung schulergänzende Betreuung",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "4-1-3-3-seb-verordnung",
-   "path": "4-1-3-3-seb-verordnung",
+   "path": "4/4-1-3-3-seb-verordnung",
    "id": "CRS 26-13",
    "eli": null,
    "title": "Verordnung über die schulergänzende Betreuung von Kindern",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "4-2-1",
-   "path": "4-2-1",
+   "path": "4/4-2-1",
    "id": "CRS, Beschluss vom 2017-04-01",
    "eli": null,
    "title": "Schul- und Disziplinarordnung",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "4-2-1-1",
-   "path": "4-2-1-1",
+   "path": "4/4-2-1-1",
    "id": "CRS, Beschluss vom 2011-09-20",
    "eli": null,
    "title": "Absenzenordnung und Urlaubsregelung für Schülerinnen und Schüler aller Stufen (inkl. Kindergarten)",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "4-2-2",
-   "path": "4-2-2",
+   "path": "4/4-2-2",
    "id": "CRS, Beschluss vom 2021-06-14",
    "eli": null,
    "title": "Reglement über den Schulzahnarztdienst",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "4-2-2-1",
-   "path": "4-2-2-1",
+   "path": "4/4-2-2-1",
    "id": "CRS, Beschluss vom 2022-03-09",
    "eli": null,
    "title": "Verordnung zum Reglement über den Schulzahnarzt-Dienst",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "4-3-1",
-   "path": "4-3-1",
+   "path": "4/4-3-1",
    "id": "CRS, Beschluss vom 2012-12-10",
    "eli": null,
    "title": "Reglement der Musikschule Unterägeri",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "4-3-1-1",
-   "path": "4-3-1-1",
+   "path": "4/4-3-1-1",
    "id": "CRS, Beschluss vom 2013-07-03",
    "eli": null,
    "title": "Vollziehungsverordnung zum Musikschulreglement für Musikschülerinnen und Musikschüler",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "4-3-1-2",
-   "path": "4-3-1-2",
+   "path": "4/4-3-1-2",
    "id": "CRS, Beschluss vom 2018-02-28",
    "eli": null,
    "title": "Richtlinien für Schulgeldermässigungen der Musikschule",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "4-5-1",
-   "path": "4-5-1",
+   "path": "4/4-5-1",
    "id": null,
    "eli": null,
    "title": "Richtlinien Sportlerinnen- und Sportlerehrungen und Award-Verleihung",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "4-7-1",
-   "path": "4-7-1",
+   "path": "4/4-7-1",
    "id": "CRS, Beschluss vom 2021-02-17",
    "eli": null,
    "title": "Benutzerverordnung Bibliothek Ägerital",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "4-7-2",
-   "path": "4-7-2",
+   "path": "4/4-7-2",
    "id": "CRS, Beschluss vom 2024-02-01",
    "eli": null,
    "title": "Benutzerverordnug Ludothek Ägerital",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "5-5-1",
-   "path": "5-5-1",
+   "path": "5/5-5-1",
    "id": "CRS, Beschluss vom 1996-12-09",
    "eli": null,
    "title": "Feuerwehrreglement",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "5-5-1-1",
-   "path": "5-5-1-1",
+   "path": "5/5-5-1-1",
    "id": "CRS, Beschluss vom 2024-09-18",
    "eli": null,
    "title": "Richtlinie zum Feuerwehrreglement",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "6-6-1",
-   "path": "6-6-1",
+   "path": "6/6-6-1",
    "id": "CRS, Beschluss vom 2022-11-01",
    "eli": null,
    "title": "Benutzungs- und Gebührenreglement für Räume und Anlagen",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "6-6-2",
-   "path": "6-6-2",
+   "path": "6/6-6-2",
    "id": "CRS, Beschluss vom 2011-10-12",
    "eli": null,
    "title": "Benützungsreglement des Kultur- und Begegnungshauses «Haus am See»",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "6-6-4",
-   "path": "6-6-4",
+   "path": "6/6-6-4",
    "id": "CRS, Beschluss vom 2022-03-09",
    "eli": null,
    "title": "Benutzungsordnung für gemeindliche Sportanlagen",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "6-6-5",
-   "path": "6-6-5",
+   "path": "6/6-6-5",
    "id": "CRS, Beschluss vom 2023-05-01",
    "eli": null,
    "title": "Reglement Strandbad Lido Unterägeri",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "6-6-6",
-   "path": "6-6-6",
+   "path": "6/6-6-6",
    "id": "CRS, Beschluss vom 2024-01-30",
    "eli": null,
    "title": "Allgemeine Nutzungsrichtlinien für die AEGERIHALLE",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "6-6-7",
-   "path": "6-6-7",
+   "path": "6/6-6-7",
    "id": "CRS, Beschluss vom 2023-01-01",
    "eli": null,
    "title": "Allgemeine Nutzungsrichtlinien für den KULTROOM15",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "6-6-8",
-   "path": "6-6-8",
+   "path": "6/6-6-8",
    "id": "CRS 6.6-8",
    "eli": null,
    "title": "Reglement Fussballplatz Chruzelen mit Clubhaus",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "7-1-1",
-   "path": "7-1-1",
+   "path": "7/7-1-1",
    "id": "CRS, Beschluss vom 2008-02-24",
    "eli": null,
    "title": "Bauordnung",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "7-1-2",
-   "path": "7-1-2",
+   "path": "7/7-1-2",
    "id": "CRS, Beschluss vom 2020-03-18",
    "eli": null,
    "title": "Kosten für die Prüfung von Jauchegruben",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "7-1-3",
-   "path": "7-1-3",
+   "path": "7/7-1-3",
    "id": "CRS, Beschluss vom 2018-11-28",
    "eli": null,
    "title": "Baubewilligungsgebühren",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "7-1-4-pgw",
-   "path": "7-1-4-pgw",
+   "path": "7/7-1-4-pgw",
    "id": "CRS 2025-02",
    "eli": null,
    "title": "Verordnung preisgünstiger Wohnungsbau",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "7-1-5",
-   "path": "7-1-5",
+   "path": "7/7-1-5",
    "id": "CRS 2026-01",
    "eli": null,
    "title": "Richtlinie über die Förderung der Entsiegelung von Flächen",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "7-4-3-2",
-   "path": "7-4-3-2",
+   "path": "7/7-4-3-2",
    "id": "CRS, Beschluss vom 2004-12-13",
    "eli": null,
    "title": "Abwasserreglement",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "7-4-3-2-1",
-   "path": "7-4-3-2-1",
+   "path": "7/7-4-3-2-1",
    "id": "CRS, Beschluss vom 2014-09-24",
    "eli": null,
    "title": "Verordnung zum Abwasserreglement",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "7-6-1",
-   "path": "7-6-1",
+   "path": "7/7-6-1",
    "id": "CRS, Beschluss vom 2003-12-15",
    "eli": null,
    "title": "Strassenreglement",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "7-7-1",
-   "path": "7-7-1",
+   "path": "7/7-7-1",
    "id": null,
    "eli": null,
    "title": "Parkplatzbewirtschaftungsreglement",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "8-2-1",
-   "path": "8-2-1",
+   "path": "8/8-2-1",
    "id": "CRS, Beschluss vom 2011-12-12",
    "eli": null,
    "title": "Bestattungs- und Friedhofreglement",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "8-2-1-1",
-   "path": "8-2-1-1",
+   "path": "8/8-2-1-1",
    "id": "CRS, Beschluss vom 2011-10-26",
    "eli": null,
    "title": "Gebührenordnung zum Bestattungs- und Friedhofreglement",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "8-3-1",
-   "path": "8-3-1",
+   "path": "8/8-3-1",
    "id": "CRS, Beschluss vom 2023-12-11",
    "eli": null,
    "title": "Reglement über das Halten von Hunden und die Erhebung der Hundesteuer",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "8-3-1-1-hundereglement",
-   "path": "8-3-1-1-hundereglement",
+   "path": "8/8-3-1-1-hundereglement",
    "id": "CRS, Beschluss vom 2024-01-24",
    "eli": null,
    "title": "Verordnung zum Reglement über das Halten von Hunden und die Erhebung der Hundesteuer",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "9-3-1",
-   "path": "9-3-1",
+   "path": "9/9-3-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Angelfischerei im Ägerisee",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "9-4-1",
-   "path": "9-4-1",
+   "path": "9/9-4-1",
    "id": "CRS, Beschluss vom 2018-11-14",
    "eli": null,
    "title": "Verordnung über die Beherbergungsabgabe",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "9-5-1-alkoholsteuer",
-   "path": "9-5-1-alkoholsteuer",
+   "path": "9/9-5-1-alkoholsteuer",
    "id": "CRS, Beschluss vom 2019-01-17",
    "eli": null,
    "title": "Gebührenordnung für den Kleinhandel mit gebrannten Wassern",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "4-1-3-4",
-   "path": "4-1-3-4",
+   "path": "4/4-1-3-4",
    "id": "CRS 26-14",
    "eli": null,
    "title": "Verordnung Betreuungsgutscheine Spielgruppen",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "7-1-6",
-   "path": "7-1-6",
+   "path": "7/7-1-6",
    "id": "CRS 26-15",
    "eli": null,
    "title": "Reglement zur Förderung erneuerbarer Energieträger",
