@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Unteraegeri only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Unteraegeri: systematic collection (unteraegeri.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Unteraegeri: systematic collection (unteraegeri.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t150751z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t140821z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t130731z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t120933z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t110655z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t100703z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t080818z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:01](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270102t050102z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t140856z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:08](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t130810z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t120745z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t110741z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t100744z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t090751z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t080747z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:20](checks/2027-01.md#ch-lexwork-unteraegeri-city-20270101t052007z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261231t111045z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261231t051751z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261229t150737z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261229t140744z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261229t130739z) | lexwork-unteraegeri-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:28](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261206t062859z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-05 06:19](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261205t061916z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-12-04 06:25](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261204t062502z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-03 06:21](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261203t062123z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-02 06:31](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261202t063116z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-01 06:58](checks/2026-12.md#ch-lexwork-unteraegeri-city-20261201t065811z) | lexwork-unteraegeri-city | 16 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-30 07:00](checks/2026-11.md#ch-lexwork-unteraegeri-city-20261130t070004z) | lexwork-unteraegeri-city | 17 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
